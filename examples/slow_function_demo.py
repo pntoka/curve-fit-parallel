@@ -7,7 +7,7 @@ from curve_fit_parallel import curve_fit_parallel
 from scipy.optimize import curve_fit
 
 
-def gaussian(x, mu, sigma, alpha, time_delay=0.01):
+def gaussian(x, mu, sigma, alpha, time_delay=0.5):
     """Simulated slow function with artificial delay."""
     time.sleep(time_delay)
     return np.exp(-0.5 * ((x - mu) / sigma) ** 2 + alpha)

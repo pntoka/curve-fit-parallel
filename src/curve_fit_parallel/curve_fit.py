@@ -12,7 +12,7 @@ from numpy.typing import ArrayLike
 import cloudpickle
 import pickle
 
-from lsq_parallel import least_squares_parallel
+from .lsq_parallel import least_squares_parallel
 
 
 class SharedMemoryCurveFitWrapper:
